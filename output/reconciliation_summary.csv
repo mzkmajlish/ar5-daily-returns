@@ -1,0 +1,8 @@
+block,items,max_abs_difference
+Summary statistics,35,2.1094237467877974e-13
+Autocorrelations,14,1.1084466677857563e-12
+AR(5) S&P 500 TR,45,3.339550858072471e-13
+AR(5) Intel,45,7.388534228880417e-14
+Market model,25,3.183231456205249e-12
+Sub-sample AR(5),64,3.452793606584237e-14
+Extreme days,40,6.106226635438361e-16
