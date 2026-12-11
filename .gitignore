@@ -1,0 +1,13 @@
+# Price data is downloaded from Yahoo Finance by src/get_data.py, not stored here
+data/
+
+# Built by run_all.py
+*.xlsx
+*.docx
+*.pdf
+output/verify/
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
