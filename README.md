@@ -1,6 +1,6 @@
 # Do daily returns predict tomorrow's?
 
-An AR(5) model of daily returns for the S&P 500 Total Return Index and Intel, from January 2016 to December 2025 (2,514 trading days). This was Group Assignment 1 in FINE 3310 (Applications of Data Science in Finance) at the Schulich School of Business, Fall 2026, done with Sachin Janagan and Nathan Park.
+An AR(5) model of daily returns for the S&P 500 Total Return Index and Intel, from January 2016 to December 2025 (2,514 trading days). Built for Group Assignment 1 in FINE 3310 (Applications of Data Science in Finance) at the Schulich School of Business, Fall 2026. The version handed in used CRSP data from WRDS (the value-weighted index and Apple), which can't be shared publicly, so this repo runs the same models on free Yahoo Finance data that anyone can download.
 
 The short answer is no, not in any way you could trade on. Five days of past returns explain 3.5% of the S&P 500's next-day return and 1.4% of Intel's.
 

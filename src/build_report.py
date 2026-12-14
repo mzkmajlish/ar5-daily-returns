@@ -323,9 +323,9 @@ def build(page_numbers=None):
          align=WD_ALIGN_PARAGRAPH.CENTER, space_after=4)
     para(doc, f"Daily returns of the {C.INDEX_NAME} and {C.STOCK_NAME}, "
               f"{start:%B %Y} to {end:%B %Y}", size=13, align=WD_ALIGN_PARAGRAPH.CENTER, space_after=10)
-    para(doc, "Group Data Science 1: Sachin Janagan, Md Zihan Khan Majlish and Nathan Park",
+    para(doc, "Md Zihan Khan Majlish (group Data Science 1)",
          size=12, bold=True, align=WD_ALIGN_PARAGRAPH.CENTER, space_after=2)
-    p_ = para(doc, "Submitted October 2026", size=12, align=WD_ALIGN_PARAGRAPH.CENTER, space_after=14)
+    p_ = para(doc, "October 2026", size=12, align=WD_ALIGN_PARAGRAPH.CENTER, space_after=14)
     rule(p_)
 
     para(doc, "Table of Contents", size=15, bold=True, space_after=6, color=NAVY)
